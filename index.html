@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BINANCE XBT - ENCRYPTED TERMINAL</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- CRT Screen Effects -->
+    <div class="crt-overlay"></div>
+    <div class="scanlines"></div>
+    <div class="noise"></div>
+    <div class="glitch-bar"></div>
+
+    <!-- Vignette Effect -->
+    <div class="vignette"></div>
+
+    <!-- Crosshairs -->
+    <div class="crosshair crosshair-tl">+</div>
+    <div class="crosshair crosshair-tr">+</div>
+    <div class="crosshair crosshair-bl">+</div>
+    <div class="crosshair crosshair-br">+</div>
+
+    <!-- Animated Grid Background -->
+    <div class="grid-background"></div>
+
+    <!-- Data Stream Left -->
+    <div class="data-stream data-stream-left">
+        <div class="stream-content" id="streamLeft"></div>
+    </div>
+
+    <!-- Data Stream Right -->
+    <div class="data-stream data-stream-right">
+        <div class="stream-content" id="streamRight"></div>
+    </div>
+
+    <!-- Main Terminal Container -->
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <div class="header-line">
+                <span class="glitch-text" data-text="BinanceXBT">BinanceXBT</span>
+            </div>
+            <div class="header-line">TERMINAL ACTIVE</div>
+            <div class="header-line">LEVEL5 ACCESS</div>
+            <div class="status-indicator">
+                <span class="dot"></span> CONNECTED
+            </div>
+        </div>
+
+        <!-- Main Message Box -->
+        <div class="main-box">
+            <div class="box-corner box-corner-tl"></div>
+            <div class="box-corner box-corner-tr"></div>
+            <div class="box-corner box-corner-bl"></div>
+            <div class="box-corner box-corner-br"></div>
+
+            <div class="box-header">MESSAGE:</div>
+            <div class="message glitch-text" data-text="WHERE DATA?">
+                WHERE<br>DATA?
+            </div>
+            <div class="subtitle">DECRYPTED PLAINTEXT</div>
+
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+        </div>
+
+        <!-- Logo Box -->
+        <div class="logo-box">
+            <div class="box-corner box-corner-tl"></div>
+            <div class="box-corner box-corner-tr"></div>
+            <div class="box-corner box-corner-bl"></div>
+            <div class="box-corner box-corner-br"></div>
+
+            <div class="logo-container">
+                <div class="logo">Ƀ</div>
+                <div class="logo-glow"></div>
+            </div>
+            <div class="brand-name glitch-text" data-text="INANCE XBT">INANCE XBT</div>
+            <div class="subtitle">DECRYPTED PLAINTEXT</div>
+
+            <!-- Animated Scanner -->
+            <div class="scanner"></div>
+        </div>
+
+        <!-- Alert Box -->
+        <div class="alert-box">
+            <div class="alert-icon">⚠</div>
+            <div class="alert-content">
+                <div class="alert-title">ALERTS (1)</div>
+                <div class="alert-message">TERMINAL UPDATE</div>
+            </div>
+        </div>
+
+        <!-- Terminal Commands -->
+        <div class="terminal-output">
+            <div class="terminal-line">> INITIALIZING SECURE CONNECTION...</div>
+            <div class="terminal-line">> BLOCKCHAIN SYNC: <span class="success">OK</span></div>
+            <div class="terminal-line">> ENCRYPTION PROTOCOL: <span class="success">ACTIVE</span></div>
+            <div class="terminal-line">> ACCESS GRANTED<span class="cursor-blink">_</span></div>
+        </div>
+    </div>
+
+    <!-- Status Bar Bottom -->
+    <div class="status-bar">
+        <div class="status-item">
+            <span class="status-label">SYSTEM:</span>
+            <span class="status-value typing-text" id="systemStatus">OPERATIONAL</span>
+        </div>
+        <div class="status-item">
+            <span class="status-label">ENCRYPTION:</span>
+            <span class="status-value">AES-256</span>
+        </div>
+        <div class="status-item">
+            <span class="status-label">UPTIME:</span>
+            <span class="status-value" id="uptime">00:00:00</span>
+        </div>
+    </div>
+
+    <!-- Version Info -->
+    <div class="version">
+        <div class="version-number">108.6</div>
+        <div class="version-label">BUILD</div>
+    </div>
+
+    <!-- Floating Particles -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Audio Toggle -->
+    <div class="audio-toggle" id="audioToggle">
+        <span class="audio-icon">♪</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
